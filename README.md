@@ -48,4 +48,4 @@ If you'd like to contribute to Pexelicons, feel free to open an issue or submit 
 
 ---
 
-<p align="center">Design & Built by <a href="https://github.com/keshav7x404">@VKeshav7x</a> | &copy; twentytwentyfive</p>
+<p align="center">Design & Built by <a href="https://github.com/keshav7x404">@Keshav7x</a> | &copy; twentytwentyfive</p>
